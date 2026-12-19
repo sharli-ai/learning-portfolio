@@ -1,0 +1,12 @@
+Customer_ID,Name,Age,City,Purchase_Amount,Membership
+101,Rahul,25.0,Surat,500.0,Gold
+102,Priya,30.0,Mumbai,1200.0,Silver
+103,Aisha,28.0,Ahmedabad,800.0,Gold
+104,Amit,29.5,Surat,450.0,Bronze
+105,Unknown,35.0,Delhi,2000.0,Gold
+106,Neha,24.0,Unknown,700.0,Silver
+107,Karan,42.0,Mumbai,1500.0,Gold
+108,Meera,29.0,Surat,850.0,Bronze
+109,Arjun,31.0,Delhi,900.0,Silver
+110,Sara,26.0,Ahmedabad,1100.0,Gold
+112,Riya,29.25,Pune,600.0,Silver
